@@ -36,6 +36,11 @@ class _MapScreenState extends State<MapScreen> {
 
   @override
   Widget build(BuildContext context) {
+    String apiKey = 'YOUR_API_KEY';
+    String region = "us-east-1";
+    String style = "Standard";
+    String colorScheme = "Light";
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('MapLibre GL'),
@@ -47,7 +52,7 @@ class _MapScreenState extends State<MapScreen> {
           target: LatLng(0.0, 0.0),
           zoom: 2.0,
         ),
-        styleString: 'https://demotiles.maplibre.org/style.json',
+        styleString: 'https://maps.geo.${region}.amazonaws.com/v2/styles/${style}/descriptor?key=${apiKey}&color-scheme=${colorScheme}',
       ),
     );
   }
