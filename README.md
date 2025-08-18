@@ -1,6 +1,6 @@
-# flutter_application_1
+# Amazon Location Map Example
 
-A new Flutter project.
+Amazon Location Map Example - A Flutter application demonstrating Amazon Location Service integration.
 
 ## Getting Started
 
